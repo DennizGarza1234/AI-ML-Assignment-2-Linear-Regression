@@ -7,7 +7,7 @@
 ---
 
 ## Dataset Description
-For this project, I used a simplified version of the **Boston Housing Dataset**.  
+For this project, I used a simplified version of the **California Housing Dataset**.  
 - **Target Variable:** `PRICE` (Median value of owner-occupied homes in $1000s)  
 - **Selected Feature(s):**  
   - `RM` – Average number of rooms per dwelling  
@@ -56,7 +56,7 @@ Example predictions for two custom inputs:
 ---
 
 ## Youtube Link
-https://youtu.be/KFy8w9YJ-oA
+https://youtu.be/biiun5D6UJU
 
 ---
 
